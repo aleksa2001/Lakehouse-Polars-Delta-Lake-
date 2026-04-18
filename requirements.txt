@@ -1,0 +1,9 @@
+polars
+deltalake
+pyarrow
+mlflow
+scikit-learn
+xgboost
+numpy
+pandas
+tqdm
